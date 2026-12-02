@@ -23,3 +23,21 @@ The program uses two processes.
 
 ## Expected Result
 The counter increases from 0 to 10 through communication between two processes.
+
+# Q4 - MPI Scatter and Gather
+
+## Objective
+To demonstrate collective communication using MPJ Express.
+
+## Scatter
+Process 0 distributes an array of 16 integers among 4 processes.
+Each process receives 4 integers.
+
+## Processing
+Each process doubles its received integers.
+
+## Gather
+The processed values are collected back at Process 0.
+
+## Expected Output
+2 4 6 8 10 12 14 16 18 20 22 24 26 28 30 32
