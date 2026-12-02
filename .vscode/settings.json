@@ -1,0 +1,9 @@
+{
+    "java.project.sourcePaths": [
+        "Q3-MPI-Lifecycle"
+    ],
+    "java.project.referencedLibraries": [
+        "c:\\Users\\dell\\Downloads\\mpj-v0_44\\mpj-v0_44\\lib\\mpi.jar",
+        "c:\\Users\\dell\\Downloads\\mpj-v0_44\\mpj-v0_44\\lib\\mpj.jar"
+    ]
+}

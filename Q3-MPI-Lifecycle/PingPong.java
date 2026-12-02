@@ -18,11 +18,8 @@ public class PingPong {
             MPI.Finalize();
             return;
         }
-
         if (rank == 0) {
-
             counter[0] = 0;
-
             while (counter[0] < 10) {
 
                 MPI.COMM_WORLD.Send(
@@ -37,7 +34,6 @@ public class PingPong {
                     "Process 0 received: " + counter[0]
                 );
             }
-
         } else if (rank == 1) {
 
             while (true) {
@@ -61,7 +57,6 @@ public class PingPong {
                 }
             }
         }
-
         MPI.Finalize();
     }
 }
